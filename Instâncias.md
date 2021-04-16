@@ -4,8 +4,8 @@ Sempre adicione novas instâncias ao final da página para que fique claro quais
 
 ## Oficiais
 
-* [api.polemicnews.com](https://api.polemicnews.com/)
-* [eetyqembe3txwcbpfyehi6bbxleqjsts6lv6nwe7l7dejs57eqov6wad.onion](http://eetyqembe3txwcbpfyehi6bbxleqjsts6lv6nwe7l7dejs57eqov6wad.onion)
+* [plmcbks.amanoteam.com](https://plmcbks.amanoteam.com/)
+* [nwbpbob7uviqgogp54qt53yftofojz7ra6pkok43lwbvdwg4wvnyx7id.onion](http://nwbpbob7uviqgogp54qt53yftofojz7ra6pkok43lwbvdwg4wvnyx7id.onion)
 
 ## Comunidade
 
